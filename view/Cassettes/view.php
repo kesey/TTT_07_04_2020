@@ -25,7 +25,7 @@
       ?>
           <form target="paypal" action="https://www.paypal.com/cgi-bin/webscr" method="post" >
               <input type="hidden" name="cmd" value="_cart">
-              <input type="hidden" name="business" value="W5BGTPVHQ5A7S">
+              <input type="hidden" name="business" value="7E5F2FJMKQYVC">
               <input type="hidden" name="lc" value="US">
               <input type="hidden" name="item_name" value="ajout panier">
               <input type="hidden" name="item_number" value="<?php echo $cassette[0]['code']; ?> // <?php foreach($cassette as $value){ echo $value['nom']." "; } ?> // <?php echo $cassette[0]['titre']; ?>">
